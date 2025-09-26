@@ -1,1 +1,2 @@
-# Proyecto-de-rafa
+print Hello word
+print How are you
